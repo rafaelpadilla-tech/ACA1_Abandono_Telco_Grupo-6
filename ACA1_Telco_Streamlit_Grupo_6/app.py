@@ -366,7 +366,7 @@ if datos["version_sklearn"] != sklearn.__version__:
     st.stop()
 
 with st.sidebar:
-    st.header("Telco · ACA 1")
+    st.header("Telco · ACA 1 - Retención de clientes-Grupo-6")
     vista = st.radio(
         "Explorar",
         ["Resumen", "Evaluación de modelos", "Simular un cliente",

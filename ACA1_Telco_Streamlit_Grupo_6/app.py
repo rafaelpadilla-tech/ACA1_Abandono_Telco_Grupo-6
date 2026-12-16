@@ -33,7 +33,7 @@ from sklearn.metrics import (
 )
 
 
-RUTA = Path(__file__).resolve().parent / "resultados" / "datos_app_telco.joblib"
+RUTA = Path(__file__).resolve().parent / "Resultados" / "datos_app_telco.joblib"
 ETIQUETAS = {
     "Contract": "Tipo de contrato",
     "tenure": "Antigüedad (meses)",
